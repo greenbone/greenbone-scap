@@ -23,7 +23,7 @@ class ScapJsonWriteWorker(BaseScapWorker[T], ABC):
     SCAP items to a single JSON file.
 
     The type of the SCAP items is to be specified by the generic type,
-    e.g. `ScapJsonWriteWorker[CPE]` will be a producer handling CPE objects.
+    e.g. `ScapJsonWriteWorker[CPE]` will be a worker handling CPE objects.
     """
 
     _item_type_plural = BaseScapWorker._item_type_plural

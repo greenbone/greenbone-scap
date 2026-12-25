@@ -113,7 +113,7 @@ class CpeMatchJsonWriteWorker(ScapJsonWriteWorker[CPEMatchString]):
 
     async def _loop_end(self) -> None:
         """
-        Callback handling the exiting the main worker loop.
+        Callback handling the exiting of the main worker loop.
 
         Makes the JSON manager write the document to the file.
         """

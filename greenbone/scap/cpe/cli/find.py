@@ -77,22 +77,22 @@ def parse_args(args: Sequence[str] | None = None) -> Namespace:
     filter_group.add_argument(
         "--version-start-including",
         metavar="VERSION",
-        help="Find CPEs with version greater or equal then VERSION",
+        help="Find CPEs with version greater than or equal to VERSION",
     )
     filter_group.add_argument(
         "--version-start-excluding",
         metavar="VERSION",
-        help="Find CPEs with version greater then VERSION",
+        help="Find CPEs with version greater than VERSION",
     )
     filter_group.add_argument(
         "--version-end-including",
         metavar="VERSION",
-        help="Find CPEs with version less or equal then VERSION",
+        help="Find CPEs with version less than or equal to VERSION",
     )
     filter_group.add_argument(
         "--version-end-excluding",
         metavar="VERSION",
-        help="Find CPEs with version less then VERSION",
+        help="Find CPEs with version less than VERSION",
     )
     filter_group.add_argument(
         "--limit",
