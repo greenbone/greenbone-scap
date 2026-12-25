@@ -29,10 +29,10 @@ T = TypeVar("T")
 class ScapDatabaseWriteWorker(BaseScapWorker[T]):
     """
     Abstract async context manager base class for a worker writing
-    SCAP items to a single JSON file.
+    SCAP items to a database.
 
     The type of the SCAP items is to be specified by the generic type,
-    e.g. `ScapJsonWriteWorker[CPE]` will be a producer handling CPE objects.
+    e.g. `ScapDatabaseWriteWorker[CPE]` will be a worker handling CPE objects.
 
     Attributes:
         _item_type_plural: Plural form of the type of items to use in

@@ -26,7 +26,7 @@ class BaseScapWorker(AbstractAsyncContextManager, ABC, Generic[T]):
     SCAP items, e.g. by writing them to a file or database.
 
     The type of the SCAP items is to be specified by the generic type,
-    e.g. `BaseScapWorker[CPE]` will be a producer handling CPE objects.
+    e.g. `BaseScapWorker[CPE]` will be a worker handling CPE objects.
     """
 
     _item_type_plural: str = "SCAP items"
@@ -118,7 +118,7 @@ class BaseScapWorker(AbstractAsyncContextManager, ABC, Generic[T]):
 
     async def _loop_end(self) -> None:
         """
-        Callback handling the exiting the main worker loop.
+        Callback handling the exiting of the main worker loop.
         """
         self._console.log(
             f"Processing of {self._processed:,} {self._item_type_plural} done"
